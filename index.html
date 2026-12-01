@@ -4,308 +4,296 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Amie Gossett</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Amie Gossett: theatre educator, ed-tech leader, curriculum and professional development. 2021 Parkway District Teacher of the Year.">
+<meta name="description" content="Amie Gossett: educational innovation, ed-tech leadership, curriculum and professional development. ISTE Certified EdTech Leader and 2021 Parkway District Teacher of the Year.">
 <meta property="og:title" content="Amie Gossett">
-<meta property="og:description" content="Theatre educator · Ed-tech leader · Curriculum & PD">
+<meta property="og:description" content="How might we make every classroom a little more amazing?">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE work, a personal professional card shown to district leaders and conference organisers
-   IDEA spike tape: the small bright marks a stage manager lays on the floor so everyone hits their place. They mark each section and each credential
-   PICTURE the headshot, large, as a full-height portrait panel in the first screen
-   COLOUR paper white, navy ink from her blazer, spike-tape vermilion accent, pale stone panels
-   TYPE Figtree throughout (picked by Amie)
-   LAYOUT laptop: name and roles left, portrait right edge to edge. Phone: portrait on top, name under it */
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0f1522);
---ink:light-dark(#16223d,#e9edf5);
---soft:light-dark(#4a5570,#a8b2c7);
---panel:light-dark(#f1efeb,#182033);
---line:light-dark(#dcd8d1,#2a3550);
---tape:light-dark(#e3412b,#ff6a52);
---navy:#16223d;
---onnavy:#eef1f7;--display:Figtree,system-ui,sans-serif;--text:Figtree,system-ui,sans-serif}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--text);overflow-x:clip;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+/* IDEA BOARD: Amie's site as a brainstorm wall. Sticky notes, push pins, handwritten asides.
+   Colours: navy ink, reddish-orange, Viridian green, plus a sticky-note yellow. Type: Figtree + Caveat for the handwriting. */
+:root{
+  color-scheme:light;
+  --navy:#16223d; --ink:#16223d; --soft:#4a5570;
+  --tape:#e3412b; --green:#40826D; --yellow:#ffe08a;
+  --paper:#f4f1ea; --card:#ffffff; --rule:#e2dccf;
+  --hand:Caveat,"Comic Sans MS",cursive; --text:Figtree,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--text);color:var(--ink);background:var(--paper);line-height:1.55;font-size:18px;overflow-x:hidden}
 a{color:inherit}
-h1,h2,h3{font-family:var(--display);line-height:1.05;letter-spacing:-.02em;margin:0}
-h2{font-size:clamp(30px,4vw,44px);font-weight:800;font-stretch:112%}
-h3{font-size:19px;font-weight:700}
-p{margin:0 0 1em}
-.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.band{padding-block:clamp(48px,7vw,96px)}
-.draftnote{background:#fff4c2;color:#3d3200;font-size:14px;text-align:center;padding:8px 16px}
-.spike{display:inline-block;width:26px;height:9px;background:var(--tape);transform:rotate(-4deg);border-radius:1px;flex:none}
-.head{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(24px,4vw)}
+.hand{font-family:var(--hand);font-weight:700}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:#fff;padding:8px 12px;z-index:9}
 
 /* nav */
-nav{border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
-.mark{font-family:var(--display);font-weight:800;font-stretch:115%;text-decoration:none;font-size:18px;display:flex;align-items:center;gap:10px}
-nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:15px}
-nav ul a{text-decoration:none;color:var(--soft)}
-nav ul a:hover{color:var(--ink)}
+nav{position:sticky;top:0;z-index:5;background:rgba(244,241,234,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
+.mark{font-weight:900;font-size:21px;text-decoration:none;letter-spacing:-.01em}
+.mark span{color:var(--tape)}
+nav ul{display:flex;gap:26px;list-style:none;font-weight:600;font-size:16px}
+nav ul a{text-decoration:none;padding:4px 0;background:linear-gradient(var(--tape),var(--tape)) 0 100%/0 3px no-repeat;transition:background-size .2s}
+nav ul a:hover{background-size:100% 3px}
+
+/* sticky note primitive */
+.n{position:relative;padding:18px 18px 16px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 12px 18px -6px rgba(22,34,61,.22);transform:rotate(var(--r,0deg));transition:transform .25s ease}
+.n:hover{transform:rotate(0deg) translateY(-3px) scale(1.02)}
+.n .pin{position:absolute;top:-8px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--tape);box-shadow:0 2px 0 rgba(0,0,0,.25),inset -3px -3px 0 rgba(0,0,0,.12)}
+.n small{display:block;font-family:var(--hand);font-weight:600;font-size:22px;line-height:1.1;margin-top:10px;opacity:.88}
+.y{background:var(--yellow)} .o{background:var(--tape);color:#fff} .g{background:var(--green);color:#fff}
+.k{background:var(--navy);color:#fff} .w{background:#fff;outline:2px solid var(--navy);outline-offset:-2px}
+.o .pin,.k .pin,.g .pin{background:var(--yellow)}
+.tape{position:absolute;top:-13px;left:50%;width:92px;height:26px;margin-left:-46px;background:rgba(227,65,43,.72);transform:rotate(-4deg)}
 
 /* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:min(88svh,760px)}
-.hero-text{display:flex;flex-direction:column;justify-content:center;padding-block:56px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:clamp(16px,4vw,56px)}
-.hero h1{font-size:calc(clamp(52px,8.4vw,112px)*var(--h1s,1));font-weight:900;font-stretch:118%;letter-spacing:-.035em;line-height:.92}
-.roles{font-size:clamp(18px,2vw,22px);font-weight:500;margin:26px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
-.roles span{display:flex;align-items:center;gap:10px}
-.roles span+span::before{content:"";width:6px;height:6px;background:var(--tape);border-radius:50%}
-.toy{margin:30px 0 0;display:flex;gap:14px;align-items:flex-start;max-width:30em;font-size:16px;color:var(--soft)}
-.toy b{display:block;color:var(--ink);font-size:18px}
-.toy .spike{margin-top:8px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid var(--ink)}
-.btn.solid{background:var(--ink);color:var(--bg)}
-.btn:hover{border-color:var(--tape)}
-.btn.solid:hover{background:var(--tape);color:#fff}
-.btn:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--tape);outline-offset:2px}
-.portrait{position:relative;background:#8a8276;overflow:hidden}
-.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
-.portrait figcaption{position:absolute;left:16px;bottom:14px;font-size:13px;color:#fff;background:rgba(0,0,0,.45);padding:3px 10px;border-radius:4px}
+.hero{padding:34px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.08fr;gap:48px;align-items:center}
+.hi{font-family:var(--hand);font-size:36px;color:var(--green);display:inline-block;transform:rotate(-3deg)}
+h1{font-size:clamp(64px,8.6vw,124px);font-weight:900;letter-spacing:-.045em;line-height:.9;margin-top:4px}
+.q{margin-top:28px;font-size:clamp(24px,2.5vw,32px);font-weight:700;line-height:1.22;max-width:14em}
+.q mark{background:var(--tape);color:#fff;padding:0 8px;border-radius:6px;display:inline-block;transform:rotate(-1.5deg);margin-top:4px}
+.sig{font-family:var(--hand);font-size:28px;color:var(--soft);margin-top:10px}
+.cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;padding:15px 26px;border-radius:12px;font-weight:700;font-size:17px;text-decoration:none;border:2.5px solid var(--navy);transition:transform .15s,box-shadow .15s}
+.btn.solid{background:var(--navy);color:#fff;box-shadow:4px 4px 0 var(--tape)}
+.btn:hover{transform:translate(-2px,-2px)}.btn.solid:hover{box-shadow:6px 6px 0 var(--tape)}
 
-/* badge strip */
-.badges{background:var(--navy);color:var(--onnavy)}
-.badges .wrap{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0}
-.badge{display:flex;flex-direction:column;gap:12px;padding:26px 18px 26px 0;border-right:1px solid rgba(255,255,255,.14);padding-left:18px}
-.badge:first-child{padding-left:0}
-.badge:last-child{border-right:0}
-.badge svg{width:42px;height:42px}
-.badge b{font-family:var(--display);font-stretch:108%;font-size:16px;line-height:1.2;font-weight:700}
-.badge small{font-size:13px;color:#b9c2d6;line-height:1.3}
+.wall{position:relative;background:var(--card);border:2px solid var(--rule);border-radius:18px;padding:22px 22px 30px;box-shadow:0 2px 0 var(--rule),0 24px 44px -12px rgba(22,34,61,.18)}
+.wall:before{content:"";position:absolute;inset:0;border-radius:16px;background-image:radial-gradient(#d9d3c6 1.2px,transparent 1.2px);background-size:22px 22px;pointer-events:none}
+.cols{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.col h3{font-family:var(--hand);font-weight:700;font-size:28px;line-height:1;margin-bottom:22px}
+.col .n{margin-bottom:26px;font-weight:700;font-size:17px;line-height:1.22;min-height:128px}
+.col .n:last-child{margin-bottom:0}
 
-/* about */
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(28px,6vw,96px);align-items:start}
-.about .lead{font-family:var(--display);font-stretch:105%;font-weight:600;font-size:clamp(24px,2.6vw,32px);line-height:1.2;letter-spacing:-.015em}
-.about .body{max-width:38em;color:var(--soft)}
-.about .body p:first-child{color:var(--ink)}
+/* sections */
+section.band{padding:90px 0}
+.label{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:34px}
+h2{font-size:clamp(38px,4.6vw,58px);font-weight:900;letter-spacing:-.035em;line-height:1}
+.label .hand{font-size:30px;color:var(--green);transform:rotate(-3deg);display:inline-block}
 
-/* recognition */
-.recog{background:var(--panel)}
-.recog .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(28px,6vw,96px)}
-.recog .intro{color:var(--soft);max-width:22em}
-.years{list-style:none;margin:0;padding:0}
-.years li{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:clamp(18px,3vw,40px);padding:22px 0;border-top:1px solid var(--line)}
-.years li:last-child{border-bottom:1px solid var(--line)}
-.yr{font-family:var(--display);font-weight:900;font-stretch:120%;font-size:clamp(34px,4.4vw,54px);line-height:.9;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.years li.top .yr{color:var(--tape)}
-.years ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;align-self:center}
-.years ul li{display:block;padding:0;border:0;font-size:18px;font-weight:500}
-.years ul li strong{font-weight:700}
-.years ul li:last-child{border-bottom:0}
-
-.alumni{margin-top:36px;border-top:2px solid var(--ink);padding-top:18px}
-.alabel{font-size:15px;font-weight:700;color:var(--soft);margin:0 0 14px}
-.stats{display:grid;gap:14px}
-.stats div{display:grid;gap:2px;font-size:15px;color:var(--soft);line-height:1.3}
-.big{font-family:var(--display);font-weight:800;font-stretch:112%;font-size:clamp(24px,2.4vw,30px);line-height:1.1;color:var(--tape);letter-spacing:-.02em}
-
-/* credentials */
-.creds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
-.cred h3{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:700;color:var(--soft);font-family:var(--text);letter-spacing:0;margin-bottom:14px}
-.cred ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
-.cred li{padding:12px 0;border-bottom:1px solid var(--line);font-weight:500;line-height:1.35}
-.cred li small{display:block;color:var(--soft);font-weight:400;font-size:14px}
+/* about: index card */
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+.lead{font-size:clamp(24px,2.4vw,30px);font-weight:700;line-height:1.28}
+.lead em{font-style:normal;background:linear-gradient(transparent 60%,rgba(64,130,109,.32) 60%)}
+.card{position:relative;background:#fff;padding:44px 40px 36px 64px;box-shadow:0 14px 28px -10px rgba(22,34,61,.22);transform:rotate(.6deg);
+  background-image:linear-gradient(90deg,transparent 46px,rgba(227,65,43,.45) 46px,rgba(227,65,43,.45) 48px,transparent 48px),repeating-linear-gradient(transparent 0 33px,#dde6f0 33px 34px);background-position:0 0,0 22px}
+.card p{line-height:34px;font-size:18px}
+.card p+p{margin-top:34px}
+.doodle{display:block;margin-top:26px;font-family:var(--hand);font-size:28px;color:var(--tape);transform:rotate(-2deg)}
 
 /* services */
-.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line);border-radius:14px;overflow:hidden}
-.svc div{background:var(--bg);padding:28px 26px 30px}
-.svc h3{margin:16px 0 8px;font-size:21px}
-.svc p{color:var(--soft);margin:0;font-size:16px}
-.svc .n{font-family:var(--display);font-weight:800;font-size:15px;color:var(--tape)}
-.sectintro{max-width:36em;color:var(--soft);margin:-12px 0 32px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 30px}
+.svc .n{padding:24px 22px 22px;min-height:210px}
+.svc h3{font-size:22px;font-weight:800;line-height:1.15;margin-bottom:10px}
+.svc p{font-size:16.5px;line-height:1.5}
+.svc .o p,.svc .g p,.svc .k p{color:rgba(255,255,255,.92)}
+
+/* recognition */
+.recog{background:var(--navy);color:#fff}
+.recog .label .hand{color:var(--yellow)}
+.string{position:relative;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:26px;padding-top:34px;align-items:start}
+.string:before{content:"";position:absolute;left:-2%;right:-2%;top:6px;height:28px;border-top:2.5px dashed rgba(255,255,255,.45);border-radius:50%}
+.string .n{color:var(--ink);font-weight:700;font-size:16.5px;line-height:1.3}
+.string .n .yr{display:block;font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1;margin-bottom:10px;color:var(--tape)}
+.string .n ul{list-style:none}
+.string .n li+li{margin-top:8px;padding-top:8px;border-top:1.5px dotted rgba(22,34,61,.25)}
+.string .big{grid-row:span 1}
+.alumni{margin-top:70px;display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.alumni .hand{font-size:34px;color:var(--yellow);transform:rotate(-3deg);max-width:9em;line-height:1.05}
+.alumni ul{display:flex;flex-wrap:wrap;gap:16px;list-style:none}
+.alumni li{border:2px dashed rgba(255,255,255,.5);border-radius:999px;padding:10px 20px;font-weight:700}
+
+/* credentials */
+.creds{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.cred{background:#fff;border-radius:6px;padding:24px 22px 22px;box-shadow:0 10px 22px -10px rgba(22,34,61,.22);position:relative}
+.cred h3{font-family:var(--hand);font-size:28px;line-height:1;color:var(--green);margin-bottom:14px}
+.cred ul{list-style:none}
+.cred li{padding:9px 0 9px 28px;position:relative;font-weight:600;font-size:16.5px;line-height:1.3;border-top:1.5px solid #eef0f4}
+.cred li:first-child{border-top:0}
+.cred li:before{content:"";position:absolute;left:2px;top:12px;width:14px;height:8px;border-left:3px solid var(--tape);border-bottom:3px solid var(--tape);transform:rotate(-45deg)}
+.cred small{display:block;font-weight:500;color:var(--soft);font-size:14.5px}
 
 /* contact */
-.contact{background:var(--navy);color:var(--onnavy)}
-.contact .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,6vw,96px)}
-.contact h2{color:#fff}
-.contact p{color:#c4cbe0}
-.links{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:12px}
-.links a{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;font-size:17px;color:#fff;min-height:44px}
-.links a:hover span{color:#ffb3a6}
-.links svg{width:22px;height:22px;flex:none}
-form{display:grid;gap:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:clamp(20px,3vw,32px)}
-.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-label{display:grid;gap:6px;font-size:14px;font-weight:600;color:#dfe4f0}
-input,textarea,select{font:16px var(--text);color:var(--navy);background:#fff;border:1px solid #c9cfdd;border-radius:8px;padding:12px 14px;width:100%}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.contact .big-note{padding:40px 38px 34px;--r:-2deg}
+.contact .big-note h2{font-size:clamp(40px,4.6vw,58px)}
+.contact .big-note p{margin-top:14px;font-size:19px;max-width:24em}
+.links{list-style:none;margin-top:24px;display:grid;gap:12px}
+.links a{display:inline-flex;align-items:center;gap:12px;font-weight:700;text-decoration:none;border-bottom:2px solid transparent}
+.links a:hover{border-color:var(--navy)}
+.links svg{width:26px;height:26px;flex:none}
+form{background:#fff;padding:34px 32px 30px;border-radius:8px;box-shadow:0 16px 30px -12px rgba(22,34,61,.25);transform:rotate(1deg);display:grid;gap:16px;position:relative}
+form .hand{font-size:28px;color:var(--green);line-height:1}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+input,textarea{font:inherit;font-size:17px;border:2px solid #cfd5e1;border-radius:10px;padding:12px 14px;background:#fbfaf7;color:var(--ink)}
+input:focus,textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(64,130,109,.25)}
 textarea{min-height:130px;resize:vertical}
-button{font:600 16px var(--text);background:var(--tape);color:#fff;border:0;border-radius:999px;min-height:50px;padding:0 26px;cursor:pointer;justify-self:start}
-button:hover{filter:brightness(1.08)}
-.formmsg{font-size:15px;color:#ffe08a;margin:0}
-footer{background:var(--navy);color:#9aa5bf;font-size:14px;border-top:1px solid rgba(255,255,255,.12)}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:22px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+button{font:inherit;font-weight:800;font-size:17px;background:var(--tape);color:#fff;border:0;border-radius:12px;padding:15px;cursor:pointer;box-shadow:4px 4px 0 var(--navy)}
+button:hover{transform:translate(-1px,-1px)}
+.formmsg{font-weight:600;color:var(--tape)}
+footer{padding:40px 0 50px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--soft);font-size:15px}
+footer .hand{font-size:24px;color:var(--green)}
 
-/* Figtree: normal width, medium weights */
-h1,h2,h3,.yr,.big,.mark,.lead,.badge b{font-stretch:100%;letter-spacing:-.02em}
-.hero h1{font-weight:600;line-height:1;letter-spacing:-.03em}
-h2,.yr,.big,.mark{font-weight:600}
-.lead{font-weight:500}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
-/* name-only hero on a navy "stage" */
-.hero{background:var(--navy);color:#fff}
-.hero h1{font-size:clamp(64px,10vw,150px);font-weight:600;color:#fff}
-.roles{color:#fff}
-.toy{color:#b9c2d6}
-.toy b{color:#fff}
-.hero .btn{border-color:#fff;color:#fff}
-.hero .btn.solid{background:#fff;color:var(--navy)}
-.hero .btn:hover{border-color:var(--tape)}
-.hero .btn.solid:hover{background:var(--tape);color:#fff}
-.stage{position:relative;overflow:hidden}
-.stage svg{position:absolute;inset:0;width:100%;height:100%}
-.badges{border-top:1px solid rgba(255,255,255,.14)}
-
-@media(max-width:1000px){
-.badges .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}
-.badge{border-bottom:1px solid rgba(255,255,255,.14)}
-.badge:nth-child(3n){border-right:0}
-.badge:nth-child(3n+1){padding-left:0}
-.badge:nth-child(n+4){border-bottom:0}
-.creds{grid-template-columns:repeat(2,minmax(0,1fr))}
-.svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+/* tablet */
+@media (max-width:1020px){
+  .hero .wrap,.about,.contact .wrap{grid-template-columns:1fr}
+  .wall{max-width:640px}
+  .svc{grid-template-columns:1fr 1fr}
+  .string{grid-template-columns:1fr 1fr;row-gap:40px}
+  .string:before{display:none}
+  .creds{grid-template-columns:1fr 1fr}
+  .alumni{grid-template-columns:1fr;gap:18px}
 }
-@media(max-width:760px){
-nav ul{display:none}
-.hero{grid-template-columns:minmax(0,1fr);min-height:0}
-.stage{display:none}
-.hero-text{padding-block:56px 64px;padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.about,.recog .grid,.contact .grid{grid-template-columns:minmax(0,1fr)}
+/* phone */
+@media (max-width:640px){
+  body{font-size:17px}
+  nav ul{display:none}
+  .hero{padding:16px 0 56px}
+  .cols{grid-template-columns:1fr 1fr;gap:18px}
+  .col:nth-child(3){grid-column:1 / -1}
+  .col:nth-child(3) .stack{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .col:nth-child(3) .n{margin-bottom:0}
+  .col .n{min-height:0;font-size:16px}
+  .wall{padding:18px 16px 22px}
+  section.band{padding:64px 0}
+  .svc,.string,.creds{grid-template-columns:1fr}
+  .svc .n{min-height:0}
+  .card{padding:34px 22px 28px 54px;background-image:linear-gradient(90deg,transparent 38px,rgba(227,65,43,.45) 38px,rgba(227,65,43,.45) 40px,transparent 40px),repeating-linear-gradient(transparent 0 33px,#dde6f0 33px 34px)}
+  .row2{grid-template-columns:1fr}
+  form{padding:26px 20px 22px;transform:none}
+  .contact .big-note{padding:32px 24px 28px}
 }
-@media(max-width:560px){
-.badges .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
-.badge,.badge:nth-child(n){padding:22px 14px;border-right:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14)}
-.badge:nth-child(2n){border-right:0;padding-right:0}
-.badge:nth-child(2n+1){padding-left:0}
-.badge:nth-child(n+5){border-bottom:0}
-.creds,.svc,.row2{grid-template-columns:minmax(0,1fr)}
-.btn{flex:1 1 auto;justify-content:center}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-
+<a class="skip" href="#about">Skip to content</a>
 
 <nav>
   <div class="wrap">
-    <a class="mark" href="#top"><span class="spike"></span>Amie Gossett</a>
+    <a class="mark" href="#top">Amie Gossett<span>.</span></a>
     <ul>
       <li><a href="#about">About</a></li>
+      <li><a href="#services">What I do</a></li>
       <li><a href="#recognition">Recognition</a></li>
-      <li><a href="#services">Work with me</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#contact">Say hi</a></li>
     </ul>
   </div>
 </nav>
 
 <header class="hero" id="top">
-  <div class="hero-text">
-    <h1>Amie<br>Gossett</h1>
-    <p class="roles"><span>Theatre educator</span><span>Ed-tech leader</span><span>Curriculum &amp; PD</span></p>
-    <p class="toy"><span class="spike"></span><span><b>2021 Parkway District Teacher of the Year</b>25 years of building programs, growing people and leading innovation.</span></p>
-    <div class="cta">
-      <a class="btn solid" href="#contact">Get in touch</a>
-      <a class="btn" href="#services">How I can help</a>
+  <div class="wrap">
+    <div>
+      <span class="hi">brainstorm with</span>
+      <h1>Amie<br>Gossett</h1>
+      <p class="q">How might we make every classroom <mark>a little more amazing?</mark></p>
+      <p class="sig">That's the question I bring to work every day.</p>
+      <div class="cta">
+        <a class="btn solid" href="#contact">Start a project with me</a>
+        <a class="btn" href="#services">What I do</a>
+      </div>
     </div>
-  </div>
-  <div class="stage" aria-hidden="true">
-    <svg viewBox="0 0 600 700" preserveAspectRatio="xMidYMax slice">
-      <defs>
-        <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#fff" stop-opacity=".16"/>
-          <stop offset="1" stop-color="#fff" stop-opacity=".03"/>
-        </linearGradient>
-        <radialGradient id="pool" cx=".5" cy=".5" r=".5">
-          <stop offset="0" stop-color="#fff" stop-opacity=".22"/>
-          <stop offset=".7" stop-color="#fff" stop-opacity=".06"/>
-          <stop offset="1" stop-color="#fff" stop-opacity="0"/>
-        </radialGradient>
-      </defs>
-      <polygon points="470,0 530,0 520,610 220,610" fill="url(#beam)"/>
-      <ellipse cx="370" cy="610" rx="200" ry="46" fill="url(#pool)"/>
-      <rect x="338" y="603" width="64" height="12" rx="1.5" fill="#e3412b" transform="rotate(-14 370 609)"/>
-      <rect x="338" y="603" width="64" height="12" rx="1.5" fill="#e3412b" transform="rotate(16 370 609)"/>
-      <rect x="0" y="664" width="600" height="2" fill="#fff" fill-opacity=".14"/>
-    </svg>
+    <div class="wall" aria-label="Idea board">
+      <div class="cols">
+        <div class="col">
+          <h3 style="color:var(--green)">ideas</h3>
+          <div class="stack">
+            <div class="n y" style="--r:-3deg"><span class="pin"></span>Tech that helps every kid, not just some<small>inclusive by design</small></div>
+            <div class="n w" style="--r:2.5deg"><span class="pin"></span>Curriculum teachers actually love using<small>teaching &amp; learning</small></div>
+          </div>
+        </div>
+        <div class="col">
+          <h3 style="color:var(--tape)">in progress</h3>
+          <div class="stack">
+            <div class="n o" style="--r:3deg"><span class="pin"></span>PD that feels like a workshop, not a lecture<small>always on</small></div>
+            <div class="n g" style="--r:-2deg"><span class="pin"></span>ISTE Community Leader<small>+ peer reviewer</small></div>
+          </div>
+        </div>
+        <div class="col">
+          <h3>shipped ✓</h3>
+          <div class="stack">
+            <div class="n k" style="--r:-2deg"><span class="pin"></span>ISTE Certified EdTech Leader<small>done!</small></div>
+            <div class="n y" style="--r:3deg"><span class="pin"></span>2021 District Teacher of the Year<small>Parkway</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </header>
 
-<section class="badges" aria-label="Certifications and roles">
+<section class="band" id="about">
   <div class="wrap">
-    <div class="badge"><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="19" fill="none" stroke="#ff6a52" stroke-width="2.5"/><text x="21" y="26" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="800" font-size="14" fill="#fff">L1</text></svg><b>Google Certified Educator</b><small>Level 1</small></div>
-    <div class="badge"><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="19" fill="none" stroke="#ff6a52" stroke-width="2.5"/><text x="21" y="26" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="800" font-size="14" fill="#fff">L2</text></svg><b>Google Certified Educator</b><small>Level 2</small></div>
-    <div class="badge"><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M21 2l17 10v18L21 40 4 30V12z" fill="none" stroke="#ff6a52" stroke-width="2.5"/><path d="M14 21l5 5 9-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><b>ISTE Certified EdTech Leader</b><small>ISTE Certification</small></div>
-    <div class="badge"><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M21 2l17 10v18L21 40 4 30V12z" fill="none" stroke="#ff6a52" stroke-width="2.5"/><circle cx="16" cy="18" r="4" fill="#fff"/><circle cx="26" cy="18" r="4" fill="#fff"/><path d="M10 30c1-5 11-5 11 0M21 30c0-5 10-5 11 0" fill="none" stroke="#fff" stroke-width="2.5"/></svg><b>ISTE Community Leader</b><small>Leadership role</small></div>
-    <div class="badge"><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M21 2l17 10v18L21 40 4 30V12z" fill="none" stroke="#ff6a52" stroke-width="2.5"/><path d="M13 14h16M13 20h16M13 26h9" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><path d="M25 27l2.5 2.5L32 25" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>ISTE Peer Reviewer</b><small>Reviews ed-tech work</small></div>
-    <div class="badge"><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="19" fill="none" stroke="#ff6a52" stroke-width="2.5"/><path d="M12 15c6 3 12 3 18 0v6c0 6-4 10-9 10s-9-4-9-10z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/><path d="M16 21h3M23 21h3" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg><b>Missouri Thespians</b><small>Executive Board Member</small></div>
+    <div class="label"><h2>About me</h2><span class="hand">the short version</span></div>
+    <div class="about">
+      <div>
+        <p class="lead">I'm happiest when a new idea leaves the whiteboard and starts <em>working for real kids in real classrooms.</em></p>
+        <span class="doodle">↳ ask me about my latest experiment!</span>
+      </div>
+      <div class="card">
+        <span class="tape"></span>
+        <p>I've spent 25 years in Parkway classrooms, as a teacher, my building's go-to for classroom tech, and a district leader in teaching and learning. My degrees run from a B.A. in Theatre to master's degrees in secondary education and in severe disabilities and autism, so I design every lesson with one question in mind: does it work for everyone in the room?</p>
+        <p>These days most of my energy goes to educational innovation. I'm an ISTE Certified EdTech Leader, an ISTE Community Leader and peer reviewer, and a Google Certified Educator. I'm moving into district curriculum and professional development, where I help teachers try new tools, plan boldly, and build lessons that reach every student.</p>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="band" id="about">
-  <div class="wrap about">
-    <div>
-      <div class="head"><span class="spike"></span><h2>About</h2></div>
-      <p class="lead">I've spent 25 years teaching students to take the stage. Now I help teachers do the same with curriculum and technology.</p>
-    </div>
-    <div class="body">
-      <p>I'm a high school theatre teacher, my building's go-to for audio, video and classroom tech, and a district leader in teaching and learning. My background runs from a B.A. in Theatre to master's degrees in secondary education and in severe disabilities and autism, so I think about every lesson from the back row of the house: does it work for everyone in the room?</p>
-      <p>These days much of my energy goes to ed-tech. I'm an ISTE Certified EdTech Leader, an ISTE Community Leader and peer reviewer, and a Google Certified Educator. I've also reviewed work for published education authors.</p>
-      <p>I'm moving toward district curriculum and professional development, where I help teachers plan, try new tools, and build lessons that reach every student.</p>
+<section class="band" id="services" style="padding-top:20px">
+  <div class="wrap">
+    <div class="label"><h2>What I do</h2><span class="hand">for schools, districts &amp; conferences</span></div>
+    <div class="svc">
+      <div class="n y" style="--r:-1.5deg"><span class="pin"></span><h3>Professional development</h3><p>Hands-on workshops teachers can use the very next morning, in person or virtual.</p></div>
+      <div class="n o" style="--r:1.5deg"><span class="pin"></span><h3>Curriculum design &amp; review</h3><p>Feedback on units, courses and published materials, from scope and sequence to a single lesson.</p></div>
+      <div class="n w" style="--r:-1deg"><span class="pin"></span><h3>Ed-tech coaching</h3><p>Helping teams choose the right tools, use Google Workspace well, and grow toward the ISTE Standards.</p></div>
+      <div class="n g" style="--r:1deg"><span class="pin"></span><h3>Accessible, inclusive tech</h3><p>A special education background, so new tools work for every learner, including students with disabilities.</p></div>
+      <div class="n k" style="--r:-1.5deg"><span class="pin"></span><h3>Speaking</h3><p>Conference sessions and keynotes on creativity, engagement and technology in the classroom.</p></div>
+      <div class="n y" style="--r:1.5deg"><span class="pin"></span><h3>Creative programs &amp; AV</h3><p>Building student programs, plus the sound, lighting and video behind school events.</p></div>
     </div>
   </div>
 </section>
 
 <section class="band recog" id="recognition">
-  <div class="wrap grid">
-    <div>
-      <div class="head"><span class="spike"></span><h2>Recognition</h2></div>
-      <p class="intro">Honors from Parkway School District, Missouri Thespians and the Emerson Excellence in Teaching program.</p>
-      <div class="alumni">
-        <p class="alabel">Where my students have gone</p>
-        <div class="stats">
-          <div><span class="big">National Broadway tours</span><span>Former students performing on stage</span></div>
-          <div><span class="big">Broadway</span><span>Former students on technical crews</span></div>
-          <div><span class="big">TV &amp; film</span><span>Former students working in the industry</span></div>
-        </div>
-      </div>
-    </div>
-    <ul class="years">
-      <li class="top"><span class="yr">2021</span><ul>
-        <li><strong>Parkway District Teacher of the Year</strong></li>
+  <div class="wrap">
+    <div class="label"><h2>Recognition</h2><span class="hand">a few happy moments</span></div>
+    <div class="string">
+      <div class="n y" style="--r:-2deg"><span class="pin"></span><span class="yr">2021</span><ul>
+        <li>Parkway District Teacher of the Year</li>
         <li>Parkway District High School Teacher of the Year</li>
         <li>Parkway West High School Teacher of the Year</li>
         <li>Emerson Excellence in Teaching Award</li>
-      </ul></li>
-      <li><span class="yr">2020</span><ul><li>Missouri Thespians Educator of the Year</li></ul></li>
-      <li><span class="yr">2016</span><ul><li>Pillar of Parkway</li></ul></li>
-      <li><span class="yr">2014</span><ul><li>Parkway West High School Teacher of the Year</li></ul></li>
-    </ul>
+      </ul></div>
+      <div class="n w" style="--r:2deg"><span class="pin"></span><span class="yr">2020</span><ul><li>Missouri Thespians Educator of the Year</li></ul></div>
+      <div class="n w" style="--r:-1.5deg"><span class="pin"></span><span class="yr">2016</span><ul><li>Pillar of Parkway</li></ul></div>
+      <div class="n w" style="--r:2.5deg"><span class="pin"></span><span class="yr">2014</span><ul><li>Parkway West High School Teacher of the Year</li></ul></div>
+    </div>
+    <div class="alumni">
+      <p class="hand">where my former students are now →</p>
+      <ul><li>National Broadway tours</li><li>Broadway technical crews</li><li>TV &amp; film</li></ul>
+    </div>
   </div>
 </section>
 
 <section class="band" id="credentials">
   <div class="wrap">
-    <div class="head"><span class="spike"></span><h2>Credentials</h2></div>
+    <div class="label"><h2>Credentials</h2><span class="hand">all the boxes, checked</span></div>
     <div class="creds">
       <div class="cred"><h3>Degrees</h3><ul>
         <li>M.A. Severe Disabilities &amp; Autism</li>
         <li>M.Ed. Secondary Education</li>
         <li>B.A. Theatre</li>
       </ul></div>
-      <div class="cred"><h3>Teaching certifications</h3><ul>
+      <div class="cred"><h3>Teaching certs</h3><ul>
         <li>Special Education, Mild to Moderate<small>K–12</small></li>
         <li>Curriculum &amp; Instruction<small>K–5</small></li>
         <li>Speech &amp; Theatre<small>9–12</small></li>
       </ul></div>
-      <div class="cred"><h3>Professional certifications</h3><ul>
+      <div class="cred"><h3>Professional certs</h3><ul>
         <li>ISTE Certified EdTech Leader</li>
         <li>Google Certified Educator<small>Level 2</small></li>
         <li>Google Certified Educator<small>Level 1</small></li>
@@ -320,50 +308,36 @@ nav ul{display:none}
   </div>
 </section>
 
-<section class="band" id="services" style="padding-top:0">
+<section class="band contact" id="contact" style="padding-top:30px">
   <div class="wrap">
-    <div class="head"><span class="spike"></span><h2>How I can help</h2></div>
-    <p class="sectintro">For schools, districts, conferences and fellow educators.</p>
-    <div class="svc">
-      <div><span class="spike"></span><h3>Professional development</h3><p>Hands-on sessions and workshops that teachers can use the next morning, in person or virtual.</p></div>
-      <div><span class="spike"></span><h3>Curriculum review</h3><p>Feedback on units, courses and published materials, from scope and sequence to the single lesson.</p></div>
-      <div><span class="spike"></span><h3>Ed-tech coaching</h3><p>Helping teachers and teams choose tools, use Google Workspace well, and work toward ISTE Standards.</p></div>
-      <div><span class="spike"></span><h3>Accessible, inclusive tech</h3><p>Drawing on a special education background so that new tools work for every learner, including students with disabilities.</p></div>
-      <div><span class="spike"></span><h3>Theatre &amp; AV consulting</h3><p>Program building, production planning, and the sound, lighting and video setups behind school events.</p></div>
-      <div><span class="spike"></span><h3>Speaking</h3><p>Conference sessions and keynotes on creativity, engagement and technology in the classroom.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band contact" id="contact">
-  <div class="wrap grid">
-    <div>
-      <div class="head"><span class="spike"></span><h2>Let's talk</h2></div>
-      <p>Planning a PD day, looking for a reviewer, or building a session for a conference? Send a note and I'll get back to you.</p>
+    <div class="n y big-note"><span class="pin"></span>
+      <h2>Let's talk!</h2>
+      <p>Planning a PD day, looking for a reviewer, or building a conference session? Send me a note and I'll get back to you.</p>
       <ul class="links">
-        <li><a href="#contact" id="emailLink" data-u="connect" data-h="amiegossett.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3" fill="#fff"/><path d="M4 7l8 6 8-6" fill="none" stroke="#16223d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>connect [at] amiegossett.com</span></a></li>
-        <li><a href="https://www.instagram.com/itsme_amieg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="#fff"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#16223d" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="#16223d"/></svg><span>Instagram @itsme_amieg</span></a></li>
-        <li><a href="https://www.linkedin.com/in/amie-gossett" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4" fill="#fff"/><path d="M7 10v7M7 7v.01M11 17v-7M11 13c0-2 1-3 2.6-3S16 11 16 13v4" stroke="#16223d" stroke-width="2.2" stroke-linecap="round"/></svg><span>LinkedIn</span></a></li>
+        <li><a href="#contact" id="emailLink" data-u="connect" data-h="amiegossett.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3" fill="#16223d"/><path d="M5 8l7 5 7-5" fill="none" stroke="#ffe08a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>connect [at] amiegossett.com</span></a></li>
+        <li><a href="https://www.instagram.com/itsme_amieg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="#16223d"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#ffe08a" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="#ffe08a"/></svg><span>Instagram @itsme_amieg</span></a></li>
+        <li><a href="https://www.linkedin.com/in/amie-gossett" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4" fill="#16223d"/><path d="M7 10v7M7 7v.01M11 17v-7M11 13c0-2 1-3 2.6-3S16 11 16 13v4" stroke="#ffe08a" stroke-width="2.2" stroke-linecap="round"/></svg><span>LinkedIn</span></a></li>
         <!-- TODO: put Amie's CV at /cv.pdf and change # to cv.pdf -->
-        <li><a href="#" data-todo="CV download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6z" fill="#fff"/><path d="M12.5 10v7M9.5 14l3 3 3-3" fill="none" stroke="#16223d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Download my CV (PDF)</span></a></li>
+        <li><a href="#" data-todo="CV download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6z" fill="#16223d"/><path d="M12.5 10v7M9.5 14l3 3 3-3" fill="none" stroke="#ffe08a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Download my CV (PDF)</span></a></li>
       </ul>
     </div>
     <!-- TODO: create a free form at formspree.io and replace YOUR_FORM_ID below -->
     <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <p class="hand">drop me a note</p>
       <div class="row2">
         <label for="name">Name<input id="name" name="name" autocomplete="name" required></label>
         <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
       </div>
       <label for="org">School or organization<input id="org" name="organization" autocomplete="organization"></label>
-      <label for="msg">How can I help?<textarea id="msg" name="message" required></textarea></label>
-      <button type="submit">Send message</button>
+      <label for="msg">What are you dreaming up?<textarea id="msg" name="message" required></textarea></label>
+      <button type="submit">Send it my way</button>
       <p class="formmsg" id="formMsg" hidden></p>
     </form>
   </div>
 </section>
 
 <footer>
-  <div class="wrap"><span>© 2026 Amie Gossett</span><span>St. Louis, Missouri</span></div>
+  <div class="wrap"><span>© 2026 Amie Gossett · St. Louis, Missouri</span><span class="hand">thanks for stopping by!</span></div>
 </footer>
 
 <script>
@@ -376,7 +350,7 @@ nav ul{display:none}
   form.addEventListener('submit', e => {
     if (form.action.includes('YOUR_FORM_ID')) {
       e.preventDefault();
-      msg.textContent = 'The contact form isn\'t connected yet. It will be before launch.';
+      msg.textContent = 'The contact form isn\'t connected yet. Email me in the meantime!';
       msg.hidden = false;
     }
   });
