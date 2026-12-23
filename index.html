@@ -88,6 +88,16 @@ nav ul a:hover{color:var(--ink)}
 .about .body{max-width:38em;color:var(--soft)}
 .about .body p:first-child{color:var(--ink)}
 
+/* mentoring and research */
+.mentor{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.mentor>div{border-top:2px solid var(--ink);padding-top:18px}
+.mentor .big{display:block;font-size:clamp(34px,3.6vw,46px)}
+.mentor h3{margin:10px 0 8px}
+.mentor p{color:var(--soft);margin:0;font-size:16px}
+.research{background:var(--navy);color:var(--onnavy);border-radius:14px;margin-top:clamp(32px,4vw,52px);padding:clamp(24px,3.4vw,44px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3.4vw,48px)}
+.research h3{color:#fff;margin:14px 0 8px;font-size:21px}
+.research p{margin:0;color:#c4cbe0;font-size:16px}
+
 /* recognition */
 .recog{background:var(--panel)}
 .recog .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(28px,6vw,96px)}
@@ -172,7 +182,9 @@ h2,.yr,.big,.mark{font-weight:600}
 .creds{grid-template-columns:repeat(2,minmax(0,1fr))}
 .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+@media(max-width:1000px){.mentor{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){
+.research{grid-template-columns:minmax(0,1fr)}
 nav ul{display:none}
 .hero{grid-template-columns:minmax(0,1fr);min-height:0}
 .stage{display:none}
@@ -180,6 +192,7 @@ nav ul{display:none}
 .about,.recog .grid,.contact .grid{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:560px){
+.mentor{grid-template-columns:minmax(0,1fr)}
 .badges .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
 .badge,.badge:nth-child(n){padding:22px 14px;border-right:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14)}
 .badge:nth-child(2n){border-right:0;padding-right:0}
@@ -199,6 +212,7 @@ nav ul{display:none}
     <a class="mark" href="#top"><span class="spike"></span>Amie Gossett</a>
     <ul>
       <li><a href="#about">About</a></li>
+      <li><a href="#mentoring">Mentoring</a></li>
       <li><a href="#recognition">Recognition</a></li>
       <li><a href="#services">Work with me</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -244,7 +258,7 @@ nav ul{display:none}
     <div class="badge"><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="19" fill="none" stroke="#ff6a52" stroke-width="2.5"/><text x="21" y="26" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="800" font-size="14" fill="#fff">L2</text></svg><b>Google Certified Educator</b><small>Level 2</small></div>
     <div class="badge"><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M21 2l17 10v18L21 40 4 30V12z" fill="none" stroke="#ff6a52" stroke-width="2.5"/><path d="M14 21l5 5 9-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><b>ISTE Certified EdTech Leader</b><small>ISTE Certification</small></div>
     <div class="badge"><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M21 2l17 10v18L21 40 4 30V12z" fill="none" stroke="#ff6a52" stroke-width="2.5"/><circle cx="16" cy="18" r="4" fill="#fff"/><circle cx="26" cy="18" r="4" fill="#fff"/><path d="M10 30c1-5 11-5 11 0M21 30c0-5 10-5 11 0" fill="none" stroke="#fff" stroke-width="2.5"/></svg><b>ISTE Community Leader</b><small>Leadership role</small></div>
-    <div class="badge"><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M21 2l17 10v18L21 40 4 30V12z" fill="none" stroke="#ff6a52" stroke-width="2.5"/><path d="M13 14h16M13 20h16M13 26h9" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><path d="M25 27l2.5 2.5L32 25" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>ISTE Peer Reviewer</b><small>Reviews ed-tech work</small></div>
+    <div class="badge"><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M21 2l17 10v18L21 40 4 30V12z" fill="none" stroke="#ff6a52" stroke-width="2.5"/><path d="M13 14h16M13 20h16M13 26h9" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><path d="M25 27l2.5 2.5L32 25" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>ISTE Peer Reviewer</b><small>Since 2026</small></div>
     <div class="badge"><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="19" fill="none" stroke="#ff6a52" stroke-width="2.5"/><path d="M12 15c6 3 12 3 18 0v6c0 6-4 10-9 10s-9-4-9-10z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/><path d="M16 21h3M23 21h3" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg><b>Missouri Thespians</b><small>Executive Board Member</small></div>
   </div>
 </section>
@@ -256,9 +270,26 @@ nav ul{display:none}
       <p class="lead">I've spent 25 years teaching students to take the stage. Now I help teachers do the same with curriculum and technology.</p>
     </div>
     <div class="body">
-      <p>I'm a high school theatre teacher, my building's go-to for audio, video and classroom tech, and a district leader in teaching and learning. My background runs from a B.A. in Theatre to master's degrees in secondary education and in severe disabilities and autism, so I think about every lesson from the back row of the house: does it work for everyone in the room?</p>
+      <p>I'm a high school theatre teacher, my building's go-to for audio, video and classroom tech, and the 2021 Parkway District Teacher of the Year. My background runs from a B.A. in Theatre to master's degrees in secondary education and in severe disabilities and autism, so I think about every lesson from the back row of the house: does it work for everyone in the room?</p>
       <p>These days much of my energy goes to ed-tech. I'm an ISTE Certified EdTech Leader, an ISTE Community Leader and peer reviewer, and a Google Certified Educator. I've also reviewed work for published education authors.</p>
       <p>I'm moving toward district curriculum and professional development, where I help teachers plan, try new tools, and build lessons that reach every student.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="mentoring" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><span class="spike"></span><h2>Mentoring and research</h2></div>
+    <div class="mentor">
+      <div><span class="big">Since 2008</span><h3>Student teachers</h3><p>I've hosted student teachers since 2008. Three who came to me from SIUE now have jobs: two teach theatre, one of them in Parkway, and one works in special education. I still mentor all three. One former student teacher from Missouri State also has a job in education.</p></div>
+      <div><span class="big">30+</span><h3>Cadet teachers</h3><p>Since 2014 I've mentored more than 30 cadet teachers, students who help teach a class they've already taken.</p></div>
+      <div><span class="big">3</span><h3>Spark! interns</h3><p>I've hosted three Spark! interns, each from a different Parkway high school. All three led lessons in my classroom.</p></div>
+      <div><span class="big">4 schools</span><h3>Student mentor program</h3><p>I founded a student mentor program that's now in all four Parkway high schools and has spread to cooking and art classes.</p></div>
+    </div>
+    <div class="research">
+      <div><span class="spike"></span><h3>Classroom research</h3><p>In October 2026 I designed and ran a controlled study in a broadcasting class, using Learning Genie. A second study follows in January 2027.</p></div>
+      <div><span class="spike"></span><h3>Forthcoming paper</h3><p>I'm a co-author with Dr. Robert Marzano and Dr. Sonny Magaña on a forthcoming paper, expected in early to mid 2027.</p></div>
+      <div><span class="spike"></span><h3>Curriculum writing</h3><p>I was the sole curriculum writer for the virtual theatre courses and the lead writer for the other theatre courses.</p></div>
     </div>
   </div>
 </section>
@@ -278,14 +309,14 @@ nav ul{display:none}
       </div>
     </div>
     <ul class="years">
+      <li><span class="yr">2022</span><ul><li>Emerson Excellence in Teaching Award</li></ul></li>
       <li class="top"><span class="yr">2021</span><ul>
         <li><strong>Parkway District Teacher of the Year</strong></li>
         <li>Parkway District High School Teacher of the Year</li>
         <li>Parkway West High School Teacher of the Year</li>
-        <li>Emerson Excellence in Teaching Award</li>
       </ul></li>
       <li><span class="yr">2020</span><ul><li>Missouri Thespians Educator of the Year</li></ul></li>
-      <li><span class="yr">2016</span><ul><li>Pillar of Parkway</li></ul></li>
+      <li><span class="yr">2018</span><ul><li>Pillar of Parkway</li></ul></li>
       <li><span class="yr">2014</span><ul><li>Parkway West High School Teacher of the Year</li></ul></li>
     </ul>
   </div>
@@ -302,7 +333,7 @@ nav ul{display:none}
       </ul></div>
       <div class="cred"><h3>Teaching certifications</h3><ul>
         <li>Special Education, Mild to Moderate<small>K–12</small></li>
-        <li>Curriculum &amp; Instruction<small>K–5</small></li>
+        <li>Elementary Education<small>K–6</small></li>
         <li>Speech &amp; Theatre<small>9–12</small></li>
       </ul></div>
       <div class="cred"><h3>Professional certifications</h3><ul>
@@ -344,8 +375,7 @@ nav ul{display:none}
         <li><a href="#contact" id="emailLink" data-u="connect" data-h="amiegossett.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3" fill="#fff"/><path d="M4 7l8 6 8-6" fill="none" stroke="#16223d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>connect [at] amiegossett.com</span></a></li>
         <li><a href="https://www.instagram.com/itsme_amieg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="#fff"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#16223d" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="#16223d"/></svg><span>Instagram @itsme_amieg</span></a></li>
         <li><a href="https://www.linkedin.com/in/amie-gossett" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4" fill="#fff"/><path d="M7 10v7M7 7v.01M11 17v-7M11 13c0-2 1-3 2.6-3S16 11 16 13v4" stroke="#16223d" stroke-width="2.2" stroke-linecap="round"/></svg><span>LinkedIn</span></a></li>
-        <!-- TODO: put Amie's CV at /cv.pdf and change # to cv.pdf -->
-        <li><a href="#" data-todo="CV download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6z" fill="#fff"/><path d="M12.5 10v7M9.5 14l3 3 3-3" fill="none" stroke="#16223d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Download my CV (PDF)</span></a></li>
+        <!-- CV link goes back here once cv.pdf is in the site (public version: no references page, no home address or phone) -->
       </ul>
     </div>
     <!-- TODO: create a free form at formspree.io and replace YOUR_FORM_ID below -->
