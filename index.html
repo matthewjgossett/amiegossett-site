@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Amie Gossett</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Amie Gossett: theatre educator, ed-tech leader, curriculum and professional development. 2021 Parkway District Teacher of the Year.">
+<meta name="description" content="Amie Gossett: theatre educator, ed-tech leader, innovative strategies, technology and professional development. 2021 Parkway District Teacher of the Year.">
 <meta property="og:title" content="Amie Gossett">
-<meta property="og:description" content="Theatre educator · Ed-tech leader · Curriculum & PD">
+<meta property="og:description" content="Theatre educator · Ed-tech leader · Innovative strategies, technology & PD">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -51,6 +51,14 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:15px}
 nav ul a{text-decoration:none;color:var(--soft)}
 nav ul a:hover{color:var(--ink)}
+
+.menu{display:none;position:relative}
+.menu summary{list-style:none;cursor:pointer;font-weight:600;font-size:16px;min-height:44px;display:flex;align-items:center;padding:0 18px;border:2px solid var(--ink);border-radius:999px}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary:focus-visible,.menu a:focus-visible{outline:3px solid var(--tape);outline-offset:2px}
+.menu ul{position:absolute;right:0;top:calc(100% + 8px);z-index:10;display:block;min-width:210px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px 0;box-shadow:0 14px 30px -12px rgba(0,0,0,.4)}
+.menu ul a{display:flex;align-items:center;min-height:44px;padding:0 20px;font-size:17px;color:var(--ink)}
+@media(max-width:760px){nav .wrap>ul{display:none}.menu{display:block}nav .wrap{padding-block:8px}}
 
 /* hero */
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:min(88svh,760px)}
@@ -185,7 +193,6 @@ h2,.yr,.big,.mark{font-weight:600}
 @media(max-width:1000px){.mentor{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){
 .research{grid-template-columns:minmax(0,1fr)}
-nav ul{display:none}
 .hero{grid-template-columns:minmax(0,1fr);min-height:0}
 .stage{display:none}
 .hero-text{padding-block:56px 64px;padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
@@ -215,15 +222,24 @@ nav ul{display:none}
       <li><a href="#mentoring">Mentoring</a></li>
       <li><a href="#recognition">Recognition</a></li>
       <li><a href="#services">Work with me</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
+    <details class="menu"><summary>Menu</summary><ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#mentoring">Mentoring</a></li>
+      <li><a href="#recognition">Recognition</a></li>
+      <li><a href="#services">Work with me</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></details>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="hero-text">
     <h1>Amie<br>Gossett</h1>
-    <p class="roles"><span>Theatre educator</span><span>Ed-tech leader</span><span>Curriculum &amp; PD</span></p>
+    <p class="roles"><span>Theatre educator</span><span>Ed-tech leader</span><span>Innovative strategies, technology &amp; PD</span></p>
     <p class="toy"><span class="spike"></span><span><b>2021 Parkway District Teacher of the Year</b>25 years of building programs, growing people and leading innovation.</span></p>
     <div class="cta">
       <a class="btn solid" href="#contact">Get in touch</a>
@@ -267,12 +283,12 @@ nav ul{display:none}
   <div class="wrap about">
     <div>
       <div class="head"><span class="spike"></span><h2>About</h2></div>
-      <p class="lead">I've spent 25 years teaching students to take the stage. Now I help teachers do the same with curriculum and technology.</p>
+      <p class="lead">I've spent 25 years teaching students to take the stage. Now I help teachers do the same with innovative strategies and technology.</p>
     </div>
     <div class="body">
       <p>I'm a high school theatre teacher, my building's go-to for audio, video and classroom tech, and the 2021 Parkway District Teacher of the Year. My background runs from a B.A. in Theatre to master's degrees in secondary education and in severe disabilities and autism, so I think about every lesson from the back row of the house: does it work for everyone in the room?</p>
       <p>These days much of my energy goes to ed-tech. I'm an ISTE Certified EdTech Leader, an ISTE Community Leader and peer reviewer, and a Google Certified Educator. I've also reviewed work for published education authors.</p>
-      <p>I'm moving toward district curriculum and professional development, where I help teachers plan, try new tools, and build lessons that reach every student.</p>
+      <p>I'm moving toward district professional development, where I help teachers plan, try innovative strategies and technology, and build lessons that reach every student.</p>
     </div>
   </div>
 </section>
@@ -289,7 +305,7 @@ nav ul{display:none}
     <div class="research">
       <div><span class="spike"></span><h3>Classroom research</h3><p>In October 2026 I designed and ran a controlled study in a broadcasting class, using Learning Genie. A second study follows in January 2027.</p></div>
       <div><span class="spike"></span><h3>Forthcoming paper</h3><p>I'm a co-author with Dr. Robert Marzano and Dr. Sonny Magaña on a forthcoming paper, expected in early to mid 2027.</p></div>
-      <div><span class="spike"></span><h3>Curriculum writing</h3><p>I was the sole curriculum writer for the virtual theatre courses and the lead writer for the other theatre courses.</p></div>
+      <div><span class="spike"></span><h3>Innovative strategies &amp; technology</h3><p>I'm a Google Certified Educator, Levels 1 and 2, and an ISTE Certified EdTech Leader. I used Learning Genie to design a broadcasting unit together with my students.</p></div>
     </div>
   </div>
 </section>
@@ -400,6 +416,7 @@ nav ul{display:none}
   // Email is assembled here so simple scrapers don't find it in the HTML
   const em = document.getElementById('emailLink');
   if (em) { const a = em.dataset.u + '@' + em.dataset.h; em.href = 'mailto:' + a; em.querySelector('span').textContent = a; }
+  document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => { a.closest('details').open = false; }));
   const msg = document.getElementById('formMsg');
   document.querySelectorAll('[data-todo]').forEach(a => a.addEventListener('click', e => {
     if (a.getAttribute('href') === '#') { e.preventDefault(); msg.textContent = a.dataset.todo + ' coming soon.'; msg.hidden = false; }
