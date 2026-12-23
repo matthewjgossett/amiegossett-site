@@ -378,8 +378,7 @@ nav ul{display:none}
         <!-- CV link goes back here once cv.pdf is in the site (public version: no references page, no home address or phone) -->
       </ul>
     </div>
-    <!-- TODO: create a free form at formspree.io and replace YOUR_FORM_ID below -->
-    <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <form id="contactForm" action="https://formspree.io/f/meakpkav" method="POST">
       <div class="row2">
         <label for="name">Name<input id="name" name="name" autocomplete="name" required></label>
         <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
@@ -401,15 +400,7 @@ nav ul{display:none}
   // Email is assembled here so simple scrapers don't find it in the HTML
   const em = document.getElementById('emailLink');
   if (em) { const a = em.dataset.u + '@' + em.dataset.h; em.href = 'mailto:' + a; em.querySelector('span').textContent = a; }
-  const form = document.getElementById('contactForm');
   const msg = document.getElementById('formMsg');
-  form.addEventListener('submit', e => {
-    if (form.action.includes('YOUR_FORM_ID')) {
-      e.preventDefault();
-      msg.textContent = 'The contact form isn\'t connected yet. It will be before launch.';
-      msg.hidden = false;
-    }
-  });
   document.querySelectorAll('[data-todo]').forEach(a => a.addEventListener('click', e => {
     if (a.getAttribute('href') === '#') { e.preventDefault(); msg.textContent = a.dataset.todo + ' coming soon.'; msg.hidden = false; }
   }));
