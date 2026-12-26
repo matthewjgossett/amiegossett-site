@@ -1,13 +1,11 @@
 # amiegossett.com
 
-One-page static site. No build step: `index.html` plus `img/`.
+Amie Gossett's website. Plain HTML and CSS with no build step, hosted on GitHub Pages. Anything pushed to `main` goes live.
 
-## Before launch
-- Hero is name-only (no photo) for now. When the real headshot arrives, it can go back in the hero or in About.
-- Contact form: make a free form at formspree.io (sign up with connect@amiegossett.com, which forwards to her Gmail), then replace `YOUR_FORM_ID` in index.html.
-- CV: add `cv.pdf` next to index.html and change the CV link's `#` to `cv.pdf`.
-- Remove the yellow "Draft for Amie" line at the top and the "Placeholder photo" caption.
-- Amie approves all wording.
+- `index.html`: the home page.
+- `portfolio.html`: the Portfolio page.
+- `favicon.svg`, `apple-touch-icon.png`: the browser tab and home screen icons.
+- `share.png`: the picture shown when the link is shared.
+- `CNAME`: the custom domain for GitHub Pages.
 
-## Hosting (free)
-Cloudflare Pages or GitHub Pages: point it at this folder, no build command, output directory `/`.
+The menu appears in both pages, so change both together. The contact form sends through Formspree.
